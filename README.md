@@ -46,6 +46,10 @@
     └── Milestone_2_Official_Report.pdf
 ```
 
+## Links & Artifacts
+- **GitHub Repository:** https://github.com/ramyalloush/cse480-machine-vision-milestone2
+- **Google Drive Project Folder (Locked Splits, Trained Checkpoints & Results):** https://drive.google.com/drive/folders/14UWq4_mq7BfEew9dEpfqGFThnr8sE3NL
+
 ## Quick Reproduction
 Run unit tests:
 ```bash
