@@ -1,0 +1,20 @@
+# Private team study guide (DO NOT PUSH)
+report/Team_Oral_Defense_Guide.html
+report/Team_Oral_Defense_Guide.pdf
+report/build_team_guide.py
+
+# Python & pytest caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Model checkpoints (stored on Google Drive)
+checkpoints/
+*.pt
+*.pth
+
+# Local OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

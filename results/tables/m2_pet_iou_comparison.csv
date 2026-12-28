@@ -1,0 +1,3 @@
+model,test_images,pet_iou_global,pet_iou_mean_per_image,pet_iou_std_per_image
+Semantic Segmentation — U-Net (ResNet-34),3669,0.8878117973075503,0.8732853292026024,0.09430850507807269
+Instance Segmentation — Mask R-CNN (ResNet-50 FPN v2),3669,0.8877841663983393,0.8794641766737527,0.08941962569952011
